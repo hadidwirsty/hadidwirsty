@@ -1,19 +1,16 @@
 <div align="center">
 
 <!-- RETRO TYPING BANNER -->
-<a href="https://github.com/hadidwirsty">
-  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=2000&pause=800&color=3FB950&center=true&vCenter=true&width=720&lines=%E2%96%B6+GREETINGS%2C+ADVENTURER!;%E2%96%B6+I'M+MUHAMMAD+HADID+WIRANSETYO;%E2%96%B6+FRONTEND+ARCHITECT+(REACT+%26+NEXT.JS);%E2%96%B6+HALF+MARATHONER+(PB+02%3A38%3A15);%E2%96%B6+ROAD+TO+42.2K+FULL+MARATHON+%F0%9F%8F%83;%E2%96%B6+CRAFTING+ENTERPRISE+WEB+APPS" alt="Retro Typing SVG" />
-</a>
 
-<br/><br/>
+[![Retro Typing SVG](https://readme-typing-svg.demolab.com/?font=Press+Start+2P&size=14&duration=2000&pause=800&color=3FB950&center=true&vCenter=true&width=720&lines=%E2%96%B6+GREETINGS%2C+ADVENTURER!;%E2%96%B6+I%27M+MUHAMMAD+HADID+WIRANSETYO;%E2%96%B6+FRONTEND+ARCHITECT+%28REACT+%26+NEXT.JS%29;%E2%96%B6+HALF+MARATHONER+%28PB+02%3A38%3A15%29;%E2%96%B6+ROAD+TO+42.2K+FULL+MARATHON+%F0%9F%8F%83;%E2%96%B6+CRAFTING+ENTERPRISE+WEB+APPS)](https://github.com/hadidwirsty)
 
 <!-- 16-BIT RETRO RPG CHARACTER STATUS CARD -->
-<img src="assets/rpg-status-card.svg" alt="Hadid's 16-bit RPG Character Sheet" width="100%" />
 
-<br/><br/>
+![Hadid's 16-bit RPG Character Sheet](./assets/rpg-status-card.svg)
 
 <!-- PIXEL ART DIVIDER -->
-<img src="assets/pixel-divider.svg" alt="Pixel Art Divider" width="100%" />
+
+![Pixel Art Divider](./assets/pixel-divider.svg)
 
 </div>
 
@@ -26,9 +23,9 @@
 ```
 
 <div align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,html,css,redux,pinia,vitest,jest,angular,vue,nuxtjs,dotnet,cs,nodejs,postgres,docker,aws,git,gitlab,vite,postman&perline=12" alt="Hadid's Core Tech Stack (SkillIcons)" />
-  </a>
+
+[![Hadid's Core Tech Stack (SkillIcons)](https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,html,css,redux,pinia,vitest,jest,angular,vue,nuxtjs,dotnet,cs,nodejs,postgres,docker,aws,git,gitlab,vite,postman&perline=12)](https://skillicons.dev)
+
 </div>
 
 <br/>
@@ -61,7 +58,9 @@
 <br/>
 
 <div align="center">
-  <img src="assets/pixel-divider.svg" alt="Pixel Art Divider" width="100%" />
+
+![Pixel Art Divider](./assets/pixel-divider.svg)
+
 </div>
 
 <br/>
@@ -101,7 +100,9 @@
 <br/>
 
 <div align="center">
-  <img src="assets/pixel-divider.svg" alt="Pixel Art Divider" width="100%" />
+
+![Pixel Art Divider](./assets/pixel-divider.svg)
+
 </div>
 
 <br/>
@@ -122,7 +123,9 @@
 <br/>
 
 <div align="center">
-  <img src="assets/pixel-divider.svg" alt="Pixel Art Divider" width="100%" />
+
+![Pixel Art Divider](./assets/pixel-divider.svg)
+
 </div>
 
 <br/>
@@ -130,22 +133,20 @@
 ### ⚔️ Adventurer's Battle Records
 
 <div align="center">
-  <a href="https://github.com/hadidwirsty">
-    <img src="https://github-readme-stats-fast.vercel.app/api?username=hadidwirsty&show_icons=true&theme=tokyonight&bg_color=0b0f17&border_color=30363d&title_color=3fb950&text_color=e6edf3&icon_color=d29922" alt="Hadid's GitHub Stats" height="165" />
-  </a>
-  <a href="https://github.com/hadidwirsty">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=hadidwirsty&theme=tokyonight&background=0b0f17&border=30363d&stroke=30363d&ring=3fb950&fire=d29922&currStreakLabel=3fb950" alt="Hadid's GitHub Streak" height="165" />
-  </a>
-  <br/><br/>
-  <a href="https://github.com/hadidwirsty">
-    <img src="https://github-readme-stats-fast.vercel.app/api/top-langs?username=hadidwirsty&layout=compact&theme=tokyonight&bg_color=0b0f17&border_color=30363d&title_color=3fb950&text_color=e6edf3" alt="Hadid's Top Languages" height="165" />
-  </a>
+
+[![Hadid's GitHub Stats](https://github-readme-stats-fast.vercel.app/api?username=hadidwirsty&show_icons=true&theme=tokyonight&bg_color=0b0f17&border_color=30363d&title_color=3fb950&text_color=e6edf3&icon_color=d29922)](https://github.com/hadidwirsty)
+[![Hadid's GitHub Streak](https://streak-stats.demolab.com/?user=hadidwirsty&theme=tokyonight&background=0b0f17&border=30363d&stroke=30363d&ring=3fb950&fire=d29922&currStreakLabel=3fb950)](https://github.com/hadidwirsty)
+
+[![Hadid's Top Languages](https://github-readme-stats-fast.vercel.app/api/top-langs?username=hadidwirsty&layout=compact&theme=tokyonight&bg_color=0b0f17&border_color=30363d&title_color=3fb950&text_color=e6edf3)](https://github.com/hadidwirsty)
+
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="assets/pixel-divider.svg" alt="Pixel Art Divider" width="100%" />
+
+![Pixel Art Divider](./assets/pixel-divider.svg)
+
 </div>
 
 <br/>
@@ -177,9 +178,9 @@
 <br/>
 
 <div align="center">
-  <a href="https://linkedin.com/in/hadidwirsty">
-    <img src="https://img.shields.io/badge/%E2%96%B6_PRESS_START_TO_COLLABORATE-238636?style=for-the-badge&logo=gamepad&logoColor=white" alt="Press Start to Collaborate" />
-  </a>
+
+[![Press Start to Collaborate](https://img.shields.io/badge/%E2%96%B6_PRESS_START_TO_COLLABORATE-238636?style=for-the-badge)](https://linkedin.com/in/hadidwirsty)
+
 </div>
 
 <br/>
