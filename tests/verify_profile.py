@@ -22,11 +22,16 @@ def test_rpg_status_card():
     # Required RPG elements
     required_keywords = [
         "MUHAMMAD HADID WIRANSETYO",
-        "Frontend Architect",
+        "Frontend Engineer",
         "Endurance Runner",
+        "Cum Laude",
         "HP", "MP", "STM", "EXP",
         "INT", "DEX", "VIT", "WIS"
     ]
+    for kw in required_keywords:
+        assert kw in content, f"Missing '{kw}' in rpg-status-card.svg"
+    assert "Frontend Architect" not in content, "'Frontend Architect' should be replaced with 'Frontend Engineer'"
+    assert "297" not in content, "Stale test count '297' should be removed from rpg-status-card.svg"
     # Location verification
     assert "Semarang, Indonesia" in content, "Missing 'Semarang, Indonesia' in rpg-status-card.svg"
     assert "Yogyakarta, ID" not in content, "'Yogyakarta, ID' should be removed from rpg-status-card.svg"
@@ -46,6 +51,16 @@ def test_readme_structure():
         "inventory",
         "quest",
         "hiblow-fleet",
+        "koridor",
+        "caterine",
+        "37 document types",
+        "cum laude",
+        "sep 2020 – jul 2024",
+        "issued jun 2025",
+        "nuxt 2",
+        "41 tools",
+        "frontend engineer",
+        "fullstack engineer",
         "intervals-icu-mcp",
         "garmin-connect-mcp",
         "linkedin.com/in/hadidwirsty",
@@ -56,8 +71,24 @@ def test_readme_structure():
     for sec in sections:
         assert sec.lower() in content.lower(), f"Missing section/link in README: {sec}"
         
-    # NDA Compliance check: Momiji or private vendor must not be present
-    assert "momiji" not in content.lower(), "NDA Violation: 'momiji' found in README.md"
+    # NDA & Audit Accuracy checks
+    forbidden_terms = [
+        "momiji",
+        "tumbuhin",
+        "command post",
+        "posko",
+        "rank #1",
+        "@react-pdf",
+        "form builder",
+        "297 tests",
+        "297+",
+        "100% rsc",
+        "issued jul 2025",
+        "sep 2020 – aug 2024",
+        "frontend architect",
+    ]
+    for term in forbidden_terms:
+        assert term not in content.lower(), f"Forbidden/stale term '{term}' found in README.md"
     assert "ipk" not in content.lower(), "GPA/IPK should not be displayed in README.md"
 
 if __name__ == "__main__":

@@ -60,7 +60,7 @@
   <!-- Row 2 & 3: Character Metadata (Spacious 2-Column Grid) -->
   <!-- Left Column -->
   <text x="40" y="92" class="text-label">CLASS     :</text>
-  <text x="136" y="92" class="text-value">Frontend Architect</text>
+  <text x="136" y="92" class="text-value">Frontend Engineer</text>
 
   <text x="40" y="118" class="text-label">SUB-CLASS :</text>
   <text x="136" y="118" class="text-value">Full-Stack &amp; Endurance Runner</text>
@@ -136,7 +136,7 @@
   <rect x="442" y="236" width="46" height="32" class="bg-panel-inner" stroke="#bc8cff" stroke-width="1" />
   <text x="465" y="257" text-anchor="middle" class="text-accent-purple" font-size="13px" font-weight="800">WIS</text>
   <text x="498" y="248" class="text-value">+94 State &amp; Automated Testing</text>
-  <text x="498" y="263" class="text-sub">TanStack, Zustand, Vitest (297 Tests), Recharts</text>
+  <text x="498" y="263" class="text-sub">TanStack, Zustand, Vitest, Recharts</text>
 
   <!-- INT STAT (FULLSTACK & SYSTEMS) -->
   <rect x="442" y="278" width="46" height="32" class="bg-panel-inner" stroke="#388bfd" stroke-width="1" />
@@ -148,11 +148,11 @@
   <rect x="442" y="320" width="46" height="32" class="bg-panel-inner" stroke="#d29922" stroke-width="1" />
   <text x="465" y="341" text-anchor="middle" class="text-accent-gold" font-size="13px" font-weight="800">VIT</text>
   <text x="498" y="332" class="text-value">+96 Endurance &amp; Discipline</text>
-  <text x="498" y="347" class="text-sub">UGM S.Kom., Half Marathoner, Production Focus</text>
+  <text x="498" y="347" class="text-sub">UGM S.Kom. (Cum Laude), Half Marathoner</text>
 
   <!-- Trait Box -->
   <rect x="442" y="372" width="362" height="36" class="bg-panel-inner" />
-  <text x="452" y="394" class="text-sub" font-size="9.5px">&#9874; SPECIAL TRAIT: Complex State, Web Security &amp; 297+ Tests</text>
+  <text x="452" y="394" class="text-sub" font-size="9.5px">&#9874; SPECIAL TRAIT: Complex State, Web Security &amp; Vitest</text>
 
 
   <!-- ==================== FOOTER STATUS STRIP ==================== -->
