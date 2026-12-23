@@ -16,6 +16,25 @@
 
 <br/>
 
+I build operational dashboards and approval workflows for enterprise web applications, primarily with TypeScript, React, and Next.js. I'm open to frontend and full-stack engineering roles.
+
+### 🏆 Selected Projects
+
+- **HiBlow Fleet** — Fleet operations and financial reporting with Next.js and PostgreSQL. Review the [demo source and Vitest tests](https://github.com/hadidwirsty/hiblow-fleet-demo), or read the [case study](https://hadidwirsty.vercel.app/portfolio/hiblow-fleet).
+- **Netmonk Analytics** — Service-order monitoring prototype developed during my Telkom Indonesia internship and extended for my UGM thesis. Read the [case study](https://hadidwirsty.vercel.app/portfolio/netmonk) and [thesis abstract](https://etd.repository.ugm.ac.id/penelitian/detail/239217).
+- **Portfolio** — Browse [all projects](https://hadidwirsty.vercel.app/portfolio) across enterprise work, an internship, and personal projects.
+
+<details>
+<summary>More projects</summary>
+
+| Quest / Artifact | Focus | Highlights & Architecture | Status |
+| :--- | :--- | :--- | :---: |
+| 🚌 **[Koridor (Case Study Portal)](https://koridor.vercel.app)** | Public Transit Case Study | *Dec 2026 – Present.* Interactive transit portal with GPS timeline and station observation simulations (simulated data) and 3D diorama (`Next.js 16`, `React 19`, `TypeScript`). Early-stage Go backend; 3 additional repositories planned. | `ACTIVE` |
+| ⌚ **[garmin-connect-mcp](https://github.com/hadidwirsty/garmin-connect-mcp)** | AI MCP Server / Biometric Telemetry | Model Context Protocol server for Garmin Connect Personal API with 25 tools: running activity analytics, FIT telemetry streams, sleep hypnograms, overnight HRV, and body battery (`TypeScript`, `MCP SDK`). | `COMPLETED` |
+| 🛡️ **[intervals-icu-mcp](https://github.com/hadidwirsty/intervals-icu-mcp)** | AI MCP Server / Endurance Analytics | Model Context Protocol integration with 41 tools connecting AI agents with **Intervals.icu** endurance analytics platform for real-time athlete physiological evaluation (`TypeScript`, `MCP SDK`). | `COMPLETED` |
+
+</details>
+
 ### 🎒 Inventory & Equipment Slots
 
 ```
@@ -74,46 +93,28 @@
 #### 🏢 PT Sigma Cipta Caraka (Telkomsigma) — Junior Programmer
 *Nov 2024 – Oct 2026 | Contract*
 > Developed and secured frontend interfaces across **10 enterprise web applications** (B2B and internal Telkom Group) using Next.js, React, Angular, Vue/Nuxt, and Blazor within daily Agile/Scrum cross-functional cycles:
-* **Whistleblowing System (Internal WBS):** Frontend interfaces for corporate ethics & governance violation management (Next.js App Router, React 19, TypeScript, Tailwind v4, TanStack Query); executive Recharts analytics, multi-stage case assessment data tables, and an evidence upload security layer with binary *magic bytes* validation and ClamAV antivirus scanning integration.
-* **MONARA 2.0 (Holiday Operational Monitoring):** Operational Service Desk monitoring dashboard (Next.js, React 19, Radix UI); ticket status monitoring with Recharts metrics, master data for ~40 service provider units, evidence uploads, and duty work shift schedule validation.
 * **Info Tender (LPSE & SiRUP):** Government procurement market intelligence platform (React 18, Vite, Radix UI); tender analytics (Recharts), LPSE & SiRUP procurement catalogs (TanStack Table), side-by-side bid comparison, KBLI scraping configuration, and automated route dwell-time tracking.
-* **Alisa 2.0 (Smart Contracting):** Smart Contracting module & Micro-Frontend Host Shell (Module Federation via Vite, React 19, Ant Design 5, TanStack Router); legal review workflows, drag-and-drop ordering for stages and approval roles, and API-backed document template previews.
-* **IS-WARE (Proof of Concept – PT KBI):** Developed frontend components and the warehouse receipt issuance workflow for a 2-week technical proposal prototype using React and Next.js across 5 user roles.
+* **Whistleblowing System (Internal WBS):** Frontend interfaces for corporate ethics & governance violation management (Next.js App Router, React 19, TypeScript, Tailwind v4, TanStack Query); executive Recharts analytics, multi-stage case assessment data tables, and an evidence upload security layer with binary *magic bytes* validation and ClamAV antivirus scanning integration.
 * **Caterine (Change Management):** IT service management frontend (Vue 3, TypeScript, Pinia, Vite); Change Advisory Board (CAB) reviewer workflows for adding, reassigning, removing, and taking over reviews, a justification matrix covering 37 document types, and coordinator permission adjustments.
+* **Alisa 2.0 (Smart Contracting):** Smart Contracting module & Micro-Frontend Host Shell (Module Federation via Vite, React 19, Ant Design 5, TanStack Router); legal review workflows, drag-and-drop ordering for stages and approval roles, and API-backed document template previews.
 * **IMAPS (BPJS Kesehatan):** Fixed-asset inventory and approval system for BPJS Kesehatan branch offices across regions (Angular 18, Ant Design NG-ZORRO, RxJS); asset directory, multi-tab approvals, asset disposal workflows, and anti-clickjacking security header hardening.
+
+<details>
+<summary>Five more Telkomsigma projects</summary>
+
+* **MONARA 2.0 (Holiday Operational Monitoring):** Operational Service Desk monitoring dashboard (Next.js, React 19, Radix UI); ticket status monitoring with Recharts metrics, master data for ~40 service provider units, evidence uploads, and duty work shift schedule validation.
+* **IS-WARE (Proof of Concept – PT KBI):** Developed frontend components and the warehouse receipt issuance workflow for a 2-week technical proposal prototype using React and Next.js across 5 user roles.
 * **CART (Continuous Automated Red Teaming):** Cyber threat intelligence and vulnerability management platform (Nuxt 3, Vue.js, Tailwind, Pinia); security testing package configuration, client target domain management, scan template modals, and schema-validated forms (Vee-Validate + Yup).
 * **PIS MARS (Pertamina International Shipping):** Marine CMS web portal built with Blazor Server (C#, .NET 8); standardizing Oktaf.UI Razor base component library, null deserialization safeguards, StickyMenu navigation, and local auth simulation middleware across 6 microservices.
 * **Enterprise Web Applications Maintenance & Security Hardening:** Vulnerability remediation on two enterprise operational portals (Vue.js, Nuxt 2, Nuxt 3, JavaScript); reusable data sanitization composables (`useSanitize`, `useSvgSanitizer`) and Content Security Policy (CSP) headers against XSS, login redirect URL sanitization (Open Redirect mitigation), and Node 22 compatible SSR route guards.
+
+</details>
 
 #### 📡 Telkom Indonesia — Developer
 *Jan 2023 – Dec 2023 | Remote · Internship*
 > **Netmonk Analytics Prototype (Internship 2023 & Thesis 2024):**
 * During the 2023 internship, maintained the Netmonk HI interface and built the initial Netmonk Analytics prototype screens (login page, embedded Metabase dashboards, and service order views).
 * For the 2024 undergraduate thesis at UGM, built the Express.js and MongoDB backend with signed JWTs (10-minute expiration) for embedded Metabase dashboards, dual-token session renewal (RTK Query), and prototype filter options covering 7 regional divisions (TREG) and 40+ branch offices (Witel). Later modernized the frontend build toolchain to Vite 6 and remediated 101 dependency vulnerabilities.
-
-<br/>
-
-<div align="center">
-
-![Pixel Art Divider](./assets/pixel-divider.svg)
-
-</div>
-
-<br/>
-
-### 🏆 Featured Open-Source Quests
-
-```
-[ FEATURED CODEBASES & ARCHITECTURAL HIGHLIGHTS ]
-```
-
-| Quest / Artifact | Focus | Highlights & Architecture | Status |
-| :--- | :--- | :--- | :---: |
-| 🚚 **[HiBlow Fleet (Public Demo)](https://github.com/hadidwirsty/hiblow-fleet-demo)** | Operational Logistics & Analytics | *Sep 2026 – Present.* Bulk cement fleet operations and financial reporting built with Next.js 16 (App Router, RSC, Server Actions), React 19, TypeScript, and PostgreSQL. Financial calculations are separated from the UI and tested with Vitest. | `DEMO` |
-| 🚌 **[Koridor (Case Study Portal)](https://koridor.vercel.app)** | Public Transit Case Study | *Dec 2026 – Present.* Interactive transit portal with GPS timeline and station observation simulations (simulated data) and 3D diorama (`Next.js 16`, `React 19`, `TypeScript`). Early-stage Go backend; 3 additional repositories planned. | `ACTIVE` |
-| ⌚ **[garmin-connect-mcp](https://github.com/hadidwirsty/garmin-connect-mcp)** | AI MCP Server / Biometric Telemetry | Model Context Protocol server for Garmin Connect Personal API with 25 tools: running activity analytics, FIT telemetry streams, sleep hypnograms, overnight HRV, and body battery (`TypeScript`, `MCP SDK`). | `COMPLETED` |
-| 🛡️ **[intervals-icu-mcp](https://github.com/hadidwirsty/intervals-icu-mcp)** | AI MCP Server / Endurance Analytics | Model Context Protocol integration with 41 tools connecting AI agents with **Intervals.icu** endurance analytics platform for real-time athlete physiological evaluation (`TypeScript`, `MCP SDK`). | `COMPLETED` |
-| 🌐 **[Portfolio & Living CV](https://hadidwirsty.vercel.app)** | Interactive Bilingual Web Experience | Interactive web portfolio and bilingual curated CV (ID/EN) built with Next.js 16, React 19, TypeScript, and Tailwind CSS v4. | `DEPLOYED` |
 
 <br/>
 

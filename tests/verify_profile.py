@@ -48,6 +48,7 @@ def test_readme_structure():
     sections = [
         "assets/rpg-status-card.svg",
         "assets/pixel-divider.svg",
+        "selected projects",
         "inventory",
         "quest",
         "hiblow-fleet",
@@ -70,6 +71,9 @@ def test_readme_structure():
     ]
     for sec in sections:
         assert sec.lower() in content.lower(), f"Missing section/link in README: {sec}"
+
+    assert content.index("assets/rpg-status-card.svg") < content.index("Selected Projects")
+    assert content.index("Selected Projects") < content.index("Inventory & Equipment Slots")
         
     # NDA & Audit Accuracy checks
     forbidden_terms = [
