@@ -1,163 +1,271 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 500" width="840" height="500" shape-rendering="crispEdges" role="img" aria-labelledby="rpgCardTitle rpgCardDesc">
-  <title id="rpgCardTitle">Muhammad Hadid Wiransetyo - 16-bit RPG Character Sheet</title>
-  <desc id="rpgCardDesc">Retro RPG status card detailing Muhammad Hadid Wiransetyo's frontend engineering craftsmanship, full-stack integration, marathon endurance attributes, and player vitals.</desc>
-  <defs>
-    <style>
-      .bg-main { fill: #0b0f17; }
-      .bg-panel { fill: #131923; }
-      .bg-panel-inner { fill: #1a2230; }
-      .bg-bar-track { fill: #090c12; }
-      
-      .border-outer { fill: #30363d; }
-      .border-highlight { fill: #58a6ff; }
-      .border-gold { fill: #d29922; }
-      .border-green { fill: #238636; }
-      
-      .text-title { font-family: ui-monospace, 'SF Mono', Menlo, Monaco, 'Courier New', monospace; font-size: 19px; font-weight: 800; fill: #ffffff; letter-spacing: 1px; }
-      .text-badge { font-family: ui-monospace, 'SF Mono', Menlo, Monaco, 'Courier New', monospace; font-size: 11px; font-weight: 700; fill: #f1e05a; letter-spacing: 0.5px; }
-      .text-label { font-family: ui-monospace, 'SF Mono', Menlo, Monaco, 'Courier New', monospace; font-size: 12px; font-weight: 700; fill: #8b949e; letter-spacing: 0.5px; }
-      .text-value { font-family: ui-monospace, 'SF Mono', Menlo, Monaco, 'Courier New', monospace; font-size: 12px; font-weight: 600; fill: #e6edf3; }
-      .text-accent-green { font-family: ui-monospace, 'SF Mono', Menlo, Monaco, 'Courier New', monospace; font-size: 12px; font-weight: 700; fill: #3fb950; }
-      .text-accent-blue { font-family: ui-monospace, 'SF Mono', Menlo, Monaco, 'Courier New', monospace; font-size: 12px; font-weight: 700; fill: #58a6ff; }
-      .text-accent-gold { font-family: ui-monospace, 'SF Mono', Menlo, Monaco, 'Courier New', monospace; font-size: 12px; font-weight: 700; fill: #d29922; }
-      .text-accent-purple { font-family: ui-monospace, 'SF Mono', Menlo, Monaco, 'Courier New', monospace; font-size: 12px; font-weight: 700; fill: #bc8cff; }
-      .text-sub { font-family: ui-monospace, 'SF Mono', Menlo, Monaco, 'Courier New', monospace; font-size: 10.5px; fill: #8b949e; }
-      .text-status { font-family: ui-monospace, 'SF Mono', Menlo, Monaco, 'Courier New', monospace; font-size: 11px; font-weight: 700; fill: #3fb950; letter-spacing: 1px; }
-
-      .hp-bar { fill: #2ea043; }
-      .mp-bar { fill: #388bfd; }
-      .stm-bar { fill: #d29922; }
-      .exp-bar { fill: #8957e5; }
-    </style>
-  </defs>
-
-  <!-- 16-BIT RETRO OUTER BEVEL BORDER -->
-  <rect x="0" y="4" width="840" height="492" class="border-outer" />
-  <rect x="4" y="0" width="832" height="500" class="border-outer" />
-  <rect x="4" y="4" width="832" height="492" class="bg-main" />
-  
-  <!-- Frame Accent Inner Lines -->
-  <rect x="10" y="10" width="820" height="480" fill="none" stroke="#21262d" stroke-width="2" />
-  <rect x="12" y="12" width="816" height="2" class="border-highlight" />
-  <rect x="12" y="486" width="816" height="2" class="border-green" />
-
-  <!-- ==================== HEADER BOX ==================== -->
-  <rect x="24" y="24" width="792" height="114" class="bg-panel" />
-  <rect x="24" y="24" width="792" height="2" class="border-outer" />
-  <rect x="24" y="136" width="792" height="2" class="border-outer" />
-
-  <!-- Row 1: Level Badge, Hero Name, Save Point -->
-  <rect x="36" y="34" width="170" height="26" class="bg-panel-inner" stroke="#d29922" stroke-width="1.5" />
-  <text x="121" y="51" text-anchor="middle" class="text-badge">&#9670; LVL 2X ADVENTURER &#9670;</text>
-
-  <text x="222" y="52" class="text-title">MUHAMMAD HADID WIRANSETYO</text>
-
-  <text x="802" y="51" text-anchor="end" class="text-badge">&#9679; [SAVE POINT: ID]</text>
-
-  <!-- Header Inner Divider Line -->
-  <rect x="36" y="68" width="768" height="1" fill="#21262d" />
-
-  <!-- Row 2 & 3: Character Metadata (Spacious 2-Column Grid) -->
-  <!-- Left Column -->
-  <text x="40" y="92" class="text-label">CLASS     :</text>
-  <text x="136" y="92" class="text-value">Frontend Engineer</text>
-
-  <text x="40" y="118" class="text-label">SUB-CLASS :</text>
-  <text x="136" y="118" class="text-value">Full-Stack &amp; Endurance Runner</text>
-
-  <!-- Right Column -->
-  <text x="470" y="92" class="text-label">GUILD     :</text>
-  <text x="566" y="92" class="text-value">Semarang, Indonesia</text>
-
-  <text x="470" y="118" class="text-label">ALIGNMENT :</text>
-  <text x="566" y="118" class="text-accent-green">Clean UI &amp; High Performance</text>
-
-
-  <!-- ==================== LEFT PANEL: VITALS & BARS ==================== -->
-  <rect x="24" y="148" width="386" height="274" class="bg-panel" />
-  <rect x="24" y="148" width="386" height="2" class="border-outer" />
-
-  <!-- Panel Title -->
-  <rect x="36" y="160" width="362" height="22" class="bg-panel-inner" />
-  <text x="46" y="175" class="text-badge">&#9632; PLAYER VITALS &amp; ENERGY</text>
-
-  <!-- HP BAR -->
-  <text x="40" y="204" class="text-accent-green">HP</text>
-  <text x="68" y="204" class="text-sub">Coding Energy</text>
-  <text x="398" y="204" text-anchor="end" class="text-value">100 / 100</text>
-  <rect x="40" y="210" width="358" height="12" class="bg-bar-track" />
-  <rect x="42" y="212" width="354" height="8" class="hp-bar" />
-  <rect x="42" y="212" width="354" height="2" fill="#4ac26b" />
-
-  <!-- MP BAR -->
-  <text x="40" y="246" class="text-accent-blue">MP</text>
-  <text x="68" y="246" class="text-sub">UI State Flow</text>
-  <text x="398" y="246" text-anchor="end" class="text-value">99 / 99</text>
-  <rect x="40" y="252" width="358" height="12" class="bg-bar-track" />
-  <rect x="42" y="254" width="354" height="8" class="mp-bar" />
-  <rect x="42" y="254" width="354" height="2" fill="#79c0ff" />
-
-  <!-- STM BAR -->
-  <text x="40" y="288" class="text-accent-gold">STM</text>
-  <text x="74" y="288" class="text-sub">Road to Marathon (HM: 21.1K)</text>
-  <text x="398" y="288" text-anchor="end" class="text-value">21.1 / 42.2 km</text>
-  <rect x="40" y="294" width="358" height="12" class="bg-bar-track" />
-  <rect x="42" y="296" width="177" height="8" class="stm-bar" />
-  <rect x="42" y="296" width="177" height="2" fill="#f1e05a" />
-
-  <!-- EXP BAR -->
-  <text x="40" y="330" class="text-accent-purple">EXP</text>
-  <text x="74" y="330" class="text-sub">2+ Yrs / UGM</text>
-  <text x="398" y="330" text-anchor="end" class="text-value">Production Ready</text>
-  <rect x="40" y="336" width="358" height="12" class="bg-bar-track" />
-  <rect x="42" y="338" width="310" height="8" class="exp-bar" />
-  <rect x="42" y="338" width="310" height="2" fill="#d2a8ff" />
-
-  <!-- Vitals Buff Box -->
-  <rect x="36" y="372" width="362" height="36" class="bg-panel-inner" />
-  <text x="48" y="394" class="text-sub" font-size="10.5px">&#9889; PB: 02:38:15 (HM Malioboro Run 2026) &#8226; Road to 42.2K</text>
-
-
-  <!-- ==================== RIGHT PANEL: ATTRIBUTES ==================== -->
-  <rect x="430" y="148" width="386" height="274" class="bg-panel" />
-  <rect x="430" y="148" width="386" height="2" class="border-outer" />
-
-  <!-- Panel Title -->
-  <rect x="442" y="160" width="362" height="22" class="bg-panel-inner" />
-  <text x="452" y="175" class="text-badge">&#9632; CORE ATTRIBUTES &amp; COMBAT SKILLS</text>
-
-  <!-- DEX STAT (PRIMARY ATTRIBUTE) -->
-  <rect x="442" y="194" width="46" height="32" class="bg-panel-inner" stroke="#3fb950" stroke-width="1" />
-  <text x="465" y="215" text-anchor="middle" class="text-accent-green" font-size="13px" font-weight="800">DEX</text>
-  <text x="498" y="206" class="text-value">+99 Frontend Craftsmanship</text>
-  <text x="498" y="221" class="text-sub">React 19, Next.js App Router, Tailwind v4, UI</text>
-
-  <!-- WIS STAT (STATE & ARCHITECTURE) -->
-  <rect x="442" y="236" width="46" height="32" class="bg-panel-inner" stroke="#bc8cff" stroke-width="1" />
-  <text x="465" y="257" text-anchor="middle" class="text-accent-purple" font-size="13px" font-weight="800">WIS</text>
-  <text x="498" y="248" class="text-value">+94 State &amp; Automated Testing</text>
-  <text x="498" y="263" class="text-sub">TanStack, Zustand, Vitest, Recharts</text>
-
-  <!-- INT STAT (FULLSTACK & SYSTEMS) -->
-  <rect x="442" y="278" width="46" height="32" class="bg-panel-inner" stroke="#388bfd" stroke-width="1" />
-  <text x="465" y="299" text-anchor="middle" class="text-accent-blue" font-size="13px" font-weight="800">INT</text>
-  <text x="498" y="290" class="text-value">+92 Full-Stack &amp; Integration</text>
-  <text x="498" y="305" class="text-sub">Node.js, PostgreSQL, Web Security &amp; MCP</text>
-
-  <!-- VIT STAT (ENDURANCE & DISCIPLINE) -->
-  <rect x="442" y="320" width="46" height="32" class="bg-panel-inner" stroke="#d29922" stroke-width="1" />
-  <text x="465" y="341" text-anchor="middle" class="text-accent-gold" font-size="13px" font-weight="800">VIT</text>
-  <text x="498" y="332" class="text-value">+96 Endurance &amp; Discipline</text>
-  <text x="498" y="347" class="text-sub">UGM S.Kom. (Cum Laude), Half Marathoner</text>
-
-  <!-- Trait Box -->
-  <rect x="442" y="372" width="362" height="36" class="bg-panel-inner" />
-  <text x="452" y="394" class="text-sub" font-size="9.5px">&#9874; SPECIAL TRAIT: Complex State, Web Security &amp; Vitest</text>
-
-
-  <!-- ==================== FOOTER STATUS STRIP ==================== -->
-  <rect x="24" y="434" width="792" height="42" class="bg-panel" />
-  <rect x="24" y="434" width="792" height="1" class="border-outer" />
-  <text x="40" y="460" class="text-status">&#9679; STATUS: ONLINE &amp; CRAFTING</text>
-  <text x="802" y="460" text-anchor="end" class="text-value" font-size="11.5px">QUEST: Enterprise Frontend Systems &amp; 42.2K Marathon</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="336" viewBox="0 0 840 336" role="img" aria-labelledby="name desc">
+<title id="name">Muhammad Hadid Wiransetyo · Frontend Engineer</title>
+<desc id="desc">A pixel runner above Semarang. Experience across 10 enterprise web applications. React, Next.js and TypeScript. UGM graduate and half marathoner.</desc>
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#102349"/><stop offset=".55" stop-color="#256882"/><stop offset="1" stop-color="#ffb277"/></linearGradient></defs>
+<path fill="#0b1727" stroke="#57e4b5" stroke-width="4" d="M12 2H828V12H838V324H828V334H12V324H2V12H12Z"/>
+<g shape-rendering="crispEdges">
+<rect x="16" y="16" width="264" height="304" fill="url(#sky)"/>
+<rect x="156" y="128" width="2" height="2" fill="#c8fff4"/>
+<rect x="228" y="100" width="2" height="2" fill="#c8fff4"/>
+<rect x="268" y="116" width="2" height="2" fill="#c8fff4"/>
+<rect x="96" y="68" width="2" height="2" fill="#c8fff4"/>
+<rect x="220" y="92" width="2" height="2" fill="#c8fff4"/>
+<rect x="52" y="28" width="2" height="2" fill="#c8fff4"/>
+<rect x="84" y="120" width="2" height="2" fill="#c8fff4"/>
+<rect x="232" y="128" width="2" height="2" fill="#c8fff4"/>
+<rect x="88" y="152" width="2" height="2" fill="#c8fff4"/>
+<rect x="228" y="104" width="2" height="2" fill="#c8fff4"/>
+<rect x="184" y="124" width="2" height="2" fill="#c8fff4"/>
+<rect x="56" y="36" width="2" height="2" fill="#c8fff4"/>
+<rect x="56" y="72" width="2" height="2" fill="#c8fff4"/>
+<rect x="60" y="76" width="2" height="2" fill="#c8fff4"/>
+<rect x="108" y="52" width="2" height="2" fill="#c8fff4"/>
+<rect x="248" y="40" width="2" height="2" fill="#c8fff4"/>
+<rect x="100" y="128" width="2" height="2" fill="#c8fff4"/>
+<rect x="44" y="152" width="2" height="2" fill="#c8fff4"/>
+<rect x="264" y="144" width="2" height="2" fill="#c8fff4"/>
+<rect x="184" y="60" width="2" height="2" fill="#c8fff4"/>
+<rect x="196" y="128" width="2" height="2" fill="#c8fff4"/>
+<rect x="232" y="152" width="2" height="2" fill="#c8fff4"/>
+<rect x="256" y="108" width="2" height="2" fill="#c8fff4"/>
+<rect x="28" y="132" width="2" height="2" fill="#c8fff4"/>
+<rect x="116" y="36" width="2" height="2" fill="#c8fff4"/>
+<rect x="252" y="112" width="2" height="2" fill="#c8fff4"/>
+<rect x="36" y="144" width="2" height="2" fill="#c8fff4"/>
+<rect x="116" y="24" width="2" height="2" fill="#c8fff4"/>
+<rect x="244" y="124" width="2" height="2" fill="#c8fff4"/>
+<rect x="84" y="52" width="2" height="2" fill="#c8fff4"/>
+<rect x="164" y="76" width="2" height="2" fill="#c8fff4"/>
+<rect x="268" y="84" width="2" height="2" fill="#c8fff4"/>
+<rect x="156" y="116" width="2" height="2" fill="#c8fff4"/>
+<rect x="36" y="92" width="2" height="2" fill="#c8fff4"/>
+<rect x="40" y="92" width="2" height="2" fill="#c8fff4"/>
+<rect x="72" y="56" width="2" height="2" fill="#c8fff4"/>
+<rect x="88" y="100" width="2" height="2" fill="#c8fff4"/>
+<rect x="256" y="112" width="2" height="2" fill="#c8fff4"/>
+<rect x="104" y="64" width="2" height="2" fill="#c8fff4"/>
+<rect x="108" y="48" width="2" height="2" fill="#c8fff4"/>
+<rect x="256" y="92" width="2" height="2" fill="#c8fff4"/>
+<rect x="108" y="24" width="2" height="2" fill="#c8fff4"/>
+<rect x="36" y="112" width="2" height="2" fill="#c8fff4"/>
+<rect x="28" y="140" width="2" height="2" fill="#c8fff4"/>
+<rect x="212" y="92" width="2" height="2" fill="#c8fff4"/>
+<rect x="144" y="36" width="2" height="2" fill="#c8fff4"/>
+<rect x="208" y="72" width="2" height="2" fill="#c8fff4"/>
+<rect x="100" y="88" width="2" height="2" fill="#c8fff4"/>
+<rect x="200" y="44" width="24" height="4" fill="#ffdf96"/>
+<rect x="192" y="48" width="40" height="4" fill="#ffdf96"/>
+<rect x="188" y="52" width="48" height="4" fill="#ffdf96"/>
+<rect x="184" y="56" width="56" height="4" fill="#ffdf96"/>
+<rect x="184" y="60" width="56" height="4" fill="#ffdf96"/>
+<rect x="180" y="64" width="64" height="4" fill="#ffdf96"/>
+<rect x="180" y="68" width="64" height="4" fill="#ffdf96"/>
+<rect x="180" y="72" width="64" height="4" fill="#ffdf96"/>
+<rect x="180" y="76" width="64" height="4" fill="#ffdf96"/>
+<rect x="180" y="80" width="64" height="4" fill="#ffdf96"/>
+<rect x="180" y="84" width="64" height="4" fill="#ffdf96"/>
+<rect x="184" y="88" width="56" height="4" fill="#ffdf96"/>
+<rect x="184" y="92" width="56" height="4" fill="#ffdf96"/>
+<rect x="188" y="96" width="48" height="4" fill="#ffdf96"/>
+<rect x="192" y="100" width="40" height="4" fill="#ffdf96"/>
+<rect x="200" y="104" width="24" height="4" fill="#ffdf96"/>
+<rect x="43" y="68" width="12" height="2" fill="#fff"/>
+<rect x="48" y="63" width="2" height="12" fill="#fff"/>
+<rect x="133" y="44" width="12" height="2" fill="#fff"/>
+<rect x="138" y="39" width="2" height="12" fill="#fff"/>
+<rect x="246" y="132" width="12" height="2" fill="#fff"/>
+<rect x="251" y="127" width="2" height="12" fill="#fff"/>
+<rect x="83" y="105" width="12" height="2" fill="#fff"/>
+<rect x="88" y="100" width="2" height="12" fill="#fff"/>
+<rect x="16" y="129" width="4" height="171" fill="#235069"/>
+<rect x="20" y="114" width="4" height="186" fill="#235069"/>
+<rect x="24" y="114" width="4" height="186" fill="#235069"/>
+<rect x="28" y="120" width="4" height="180" fill="#235069"/>
+<rect x="32" y="132" width="4" height="168" fill="#235069"/>
+<rect x="36" y="126" width="4" height="174" fill="#235069"/>
+<rect x="40" y="129" width="4" height="171" fill="#235069"/>
+<rect x="44" y="132" width="4" height="168" fill="#235069"/>
+<rect x="48" y="132" width="4" height="168" fill="#235069"/>
+<rect x="52" y="150" width="4" height="150" fill="#235069"/>
+<rect x="56" y="147" width="4" height="153" fill="#235069"/>
+<rect x="60" y="150" width="4" height="150" fill="#235069"/>
+<rect x="64" y="150" width="4" height="150" fill="#235069"/>
+<rect x="68" y="156" width="4" height="144" fill="#235069"/>
+<rect x="72" y="162" width="4" height="138" fill="#235069"/>
+<rect x="76" y="174" width="4" height="126" fill="#235069"/>
+<rect x="80" y="177" width="4" height="123" fill="#235069"/>
+<rect x="84" y="177" width="4" height="123" fill="#235069"/>
+<rect x="88" y="183" width="4" height="117" fill="#235069"/>
+<rect x="92" y="177" width="4" height="123" fill="#235069"/>
+<rect x="96" y="195" width="4" height="105" fill="#235069"/>
+<rect x="100" y="195" width="4" height="105" fill="#235069"/>
+<rect x="104" y="204" width="4" height="96" fill="#235069"/>
+<rect x="108" y="195" width="4" height="105" fill="#235069"/>
+<rect x="112" y="204" width="4" height="96" fill="#235069"/>
+<rect x="116" y="210" width="4" height="90" fill="#235069"/>
+<rect x="120" y="213" width="4" height="87" fill="#235069"/>
+<rect x="124" y="222" width="4" height="78" fill="#235069"/>
+<rect x="128" y="222" width="4" height="78" fill="#235069"/>
+<rect x="132" y="213" width="4" height="87" fill="#235069"/>
+<rect x="136" y="219" width="4" height="81" fill="#235069"/>
+<rect x="140" y="201" width="4" height="99" fill="#235069"/>
+<rect x="144" y="204" width="4" height="96" fill="#235069"/>
+<rect x="148" y="201" width="4" height="99" fill="#235069"/>
+<rect x="152" y="189" width="4" height="111" fill="#235069"/>
+<rect x="156" y="189" width="4" height="111" fill="#235069"/>
+<rect x="160" y="186" width="4" height="114" fill="#235069"/>
+<rect x="164" y="192" width="4" height="108" fill="#235069"/>
+<rect x="168" y="174" width="4" height="126" fill="#235069"/>
+<rect x="172" y="183" width="4" height="117" fill="#235069"/>
+<rect x="176" y="168" width="4" height="132" fill="#235069"/>
+<rect x="180" y="162" width="4" height="138" fill="#235069"/>
+<rect x="184" y="168" width="4" height="132" fill="#235069"/>
+<rect x="188" y="165" width="4" height="135" fill="#235069"/>
+<rect x="192" y="153" width="4" height="147" fill="#235069"/>
+<rect x="196" y="153" width="4" height="147" fill="#235069"/>
+<rect x="200" y="144" width="4" height="156" fill="#235069"/>
+<rect x="204" y="150" width="4" height="150" fill="#235069"/>
+<rect x="208" y="141" width="4" height="159" fill="#235069"/>
+<rect x="212" y="144" width="4" height="156" fill="#235069"/>
+<rect x="216" y="126" width="4" height="174" fill="#235069"/>
+<rect x="220" y="129" width="4" height="171" fill="#235069"/>
+<rect x="224" y="120" width="4" height="180" fill="#235069"/>
+<rect x="228" y="120" width="4" height="180" fill="#235069"/>
+<rect x="232" y="120" width="4" height="180" fill="#235069"/>
+<rect x="236" y="126" width="4" height="174" fill="#235069"/>
+<rect x="240" y="117" width="4" height="183" fill="#235069"/>
+<rect x="244" y="120" width="4" height="180" fill="#235069"/>
+<rect x="248" y="117" width="4" height="183" fill="#235069"/>
+<rect x="252" y="114" width="4" height="186" fill="#235069"/>
+<rect x="256" y="120" width="4" height="180" fill="#235069"/>
+<rect x="260" y="129" width="4" height="171" fill="#235069"/>
+<rect x="264" y="120" width="4" height="180" fill="#235069"/>
+<rect x="268" y="126" width="4" height="174" fill="#235069"/>
+<rect x="272" y="126" width="4" height="174" fill="#235069"/>
+<rect x="276" y="120" width="4" height="180" fill="#235069"/>
+<rect x="16" y="204" width="12" height="76" fill="#122e48"/>
+<rect x="20" y="258" width="4" height="3" fill="#72bfca"/>
+<rect x="28" y="220" width="12" height="60" fill="#122e48"/>
+<rect x="32" y="226" width="4" height="3" fill="#efa969"/>
+<rect x="32" y="242" width="4" height="3" fill="#efa969"/>
+<rect x="32" y="250" width="4" height="3" fill="#72bfca"/>
+<rect x="32" y="258" width="4" height="3" fill="#efa969"/>
+<rect x="40" y="216" width="12" height="64" fill="#122e48"/>
+<rect x="44" y="222" width="4" height="3" fill="#efa969"/>
+<rect x="44" y="230" width="4" height="3" fill="#efa969"/>
+<rect x="44" y="238" width="4" height="3" fill="#72bfca"/>
+<rect x="44" y="254" width="4" height="3" fill="#72bfca"/>
+<rect x="44" y="262" width="4" height="3" fill="#72bfca"/>
+<rect x="52" y="200" width="12" height="80" fill="#122e48"/>
+<rect x="56" y="206" width="4" height="3" fill="#efa969"/>
+<rect x="56" y="222" width="4" height="3" fill="#72bfca"/>
+<rect x="56" y="230" width="4" height="3" fill="#72bfca"/>
+<rect x="56" y="238" width="4" height="3" fill="#efa969"/>
+<rect x="56" y="246" width="4" height="3" fill="#72bfca"/>
+<rect x="56" y="262" width="4" height="3" fill="#efa969"/>
+<rect x="64" y="232" width="12" height="48" fill="#122e48"/>
+<rect x="68" y="238" width="4" height="3" fill="#efa969"/>
+<rect x="68" y="246" width="4" height="3" fill="#efa969"/>
+<rect x="68" y="262" width="4" height="3" fill="#72bfca"/>
+<rect x="76" y="232" width="12" height="48" fill="#122e48"/>
+<rect x="80" y="238" width="4" height="3" fill="#efa969"/>
+<rect x="80" y="254" width="4" height="3" fill="#72bfca"/>
+<rect x="80" y="262" width="4" height="3" fill="#72bfca"/>
+<rect x="88" y="216" width="12" height="64" fill="#122e48"/>
+<rect x="92" y="238" width="4" height="3" fill="#efa969"/>
+<rect x="92" y="262" width="4" height="3" fill="#efa969"/>
+<rect x="100" y="224" width="12" height="56" fill="#122e48"/>
+<rect x="104" y="238" width="4" height="3" fill="#72bfca"/>
+<rect x="104" y="246" width="4" height="3" fill="#efa969"/>
+<rect x="104" y="262" width="4" height="3" fill="#72bfca"/>
+<rect x="112" y="236" width="12" height="44" fill="#122e48"/>
+<rect x="116" y="242" width="4" height="3" fill="#efa969"/>
+<rect x="116" y="250" width="4" height="3" fill="#efa969"/>
+<rect x="124" y="200" width="12" height="80" fill="#122e48"/>
+<rect x="128" y="222" width="4" height="3" fill="#efa969"/>
+<rect x="128" y="238" width="4" height="3" fill="#72bfca"/>
+<rect x="128" y="254" width="4" height="3" fill="#efa969"/>
+<rect x="136" y="192" width="12" height="88" fill="#122e48"/>
+<rect x="140" y="198" width="4" height="3" fill="#72bfca"/>
+<rect x="140" y="222" width="4" height="3" fill="#72bfca"/>
+<rect x="140" y="230" width="4" height="3" fill="#efa969"/>
+<rect x="140" y="238" width="4" height="3" fill="#efa969"/>
+<rect x="140" y="254" width="4" height="3" fill="#72bfca"/>
+<rect x="148" y="212" width="12" height="68" fill="#122e48"/>
+<rect x="152" y="234" width="4" height="3" fill="#efa969"/>
+<rect x="152" y="258" width="4" height="3" fill="#efa969"/>
+<rect x="160" y="204" width="12" height="76" fill="#122e48"/>
+<rect x="164" y="218" width="4" height="3" fill="#72bfca"/>
+<rect x="164" y="226" width="4" height="3" fill="#efa969"/>
+<rect x="164" y="242" width="4" height="3" fill="#72bfca"/>
+<rect x="164" y="258" width="4" height="3" fill="#efa969"/>
+<rect x="172" y="192" width="12" height="88" fill="#122e48"/>
+<rect x="176" y="206" width="4" height="3" fill="#72bfca"/>
+<rect x="176" y="230" width="4" height="3" fill="#efa969"/>
+<rect x="184" y="240" width="12" height="40" fill="#122e48"/>
+<rect x="188" y="254" width="4" height="3" fill="#efa969"/>
+<rect x="196" y="204" width="12" height="76" fill="#122e48"/>
+<rect x="200" y="218" width="4" height="3" fill="#72bfca"/>
+<rect x="200" y="234" width="4" height="3" fill="#efa969"/>
+<rect x="200" y="250" width="4" height="3" fill="#efa969"/>
+<rect x="200" y="258" width="4" height="3" fill="#72bfca"/>
+<rect x="208" y="208" width="12" height="72" fill="#122e48"/>
+<rect x="212" y="214" width="4" height="3" fill="#72bfca"/>
+<rect x="212" y="230" width="4" height="3" fill="#efa969"/>
+<rect x="212" y="246" width="4" height="3" fill="#efa969"/>
+<rect x="220" y="228" width="12" height="52" fill="#122e48"/>
+<rect x="224" y="242" width="4" height="3" fill="#72bfca"/>
+<rect x="224" y="250" width="4" height="3" fill="#efa969"/>
+<rect x="224" y="258" width="4" height="3" fill="#efa969"/>
+<rect x="232" y="220" width="12" height="60" fill="#122e48"/>
+<rect x="236" y="234" width="4" height="3" fill="#efa969"/>
+<rect x="236" y="242" width="4" height="3" fill="#72bfca"/>
+<rect x="236" y="258" width="4" height="3" fill="#72bfca"/>
+<rect x="244" y="208" width="12" height="72" fill="#122e48"/>
+<rect x="248" y="238" width="4" height="3" fill="#72bfca"/>
+<rect x="256" y="212" width="12" height="68" fill="#122e48"/>
+<rect x="260" y="218" width="4" height="3" fill="#72bfca"/>
+<rect x="260" y="226" width="4" height="3" fill="#efa969"/>
+<rect x="260" y="242" width="4" height="3" fill="#efa969"/>
+<rect x="260" y="250" width="4" height="3" fill="#72bfca"/>
+<rect x="260" y="258" width="4" height="3" fill="#efa969"/>
+<rect x="268" y="200" width="12" height="80" fill="#122e48"/>
+<rect x="272" y="206" width="4" height="3" fill="#efa969"/>
+<rect x="16" y="268" width="264" height="52" fill="#091325"/>
+<rect x="16" y="268" width="264" height="4" fill="#69f1c1"/>
+<rect x="20" y="272" width="8" height="4" fill="#247674"/>
+<rect x="36" y="272" width="8" height="4" fill="#247674"/>
+<rect x="52" y="272" width="8" height="4" fill="#247674"/>
+<rect x="68" y="272" width="8" height="4" fill="#247674"/>
+<rect x="84" y="272" width="8" height="4" fill="#247674"/>
+<rect x="100" y="272" width="8" height="4" fill="#247674"/>
+<rect x="116" y="272" width="8" height="4" fill="#247674"/>
+<rect x="132" y="272" width="8" height="4" fill="#247674"/>
+<rect x="148" y="272" width="8" height="4" fill="#247674"/>
+<rect x="164" y="272" width="8" height="4" fill="#247674"/>
+<rect x="180" y="272" width="8" height="4" fill="#247674"/>
+<rect x="196" y="272" width="8" height="4" fill="#247674"/>
+<rect x="212" y="272" width="8" height="4" fill="#247674"/>
+<rect x="228" y="272" width="8" height="4" fill="#247674"/>
+<rect x="244" y="272" width="8" height="4" fill="#247674"/>
+<rect x="260" y="272" width="8" height="4" fill="#247674"/>
+<path fill="#081126" d="M151 76h8v8h-8ZM159 76h8v8h-8ZM167 76h8v8h-8ZM175 76h8v8h-8ZM183 76h8v8h-8ZM191 76h8v8h-8ZM143 84h8v8h-8ZM199 84h8v8h-8ZM135 92h8v8h-8ZM135 100h8v8h-8ZM159 100h8v8h-8ZM167 100h8v8h-8ZM175 100h8v8h-8ZM183 100h8v8h-8ZM191 100h8v8h-8ZM135 108h8v8h-8ZM143 108h8v8h-8ZM151 108h8v8h-8ZM175 108h8v8h-8ZM191 108h8v8h-8ZM143 116h8v8h-8ZM159 116h8v8h-8ZM143 124h8v8h-8ZM151 124h8v8h-8ZM159 132h8v8h-8ZM167 132h8v8h-8ZM175 140h8v8h-8ZM119 148h8v8h-8ZM127 148h8v8h-8ZM175 148h8v8h-8ZM111 156h8v8h-8ZM127 156h8v8h-8ZM183 156h8v8h-8ZM103 164h8v8h-8ZM119 164h8v8h-8ZM127 164h8v8h-8ZM167 164h8v8h-8ZM183 164h8v8h-8ZM191 164h8v8h-8ZM95 172h8v8h-8ZM119 172h8v8h-8ZM167 172h8v8h-8ZM175 172h8v8h-8ZM111 180h8v8h-8ZM159 180h8v8h-8ZM183 180h8v8h-8ZM191 180h8v8h-8ZM111 188h8v8h-8ZM119 188h8v8h-8ZM159 188h8v8h-8ZM111 196h8v8h-8ZM167 196h8v8h-8ZM175 196h8v8h-8ZM183 196h8v8h-8ZM103 204h8v8h-8ZM151 204h8v8h-8ZM159 204h8v8h-8ZM191 204h8v8h-8ZM95 212h8v8h-8ZM135 212h8v8h-8ZM143 212h8v8h-8ZM167 212h8v8h-8ZM191 212h8v8h-8ZM71 220h8v8h-8ZM87 220h8v8h-8ZM119 220h8v8h-8ZM167 220h8v8h-8ZM191 220h8v8h-8ZM71 228h8v8h-8ZM87 228h8v8h-8ZM103 228h8v8h-8ZM111 228h8v8h-8ZM167 228h8v8h-8ZM191 228h8v8h-8ZM71 236h8v8h-8ZM79 236h8v8h-8ZM87 236h8v8h-8ZM95 236h8v8h-8ZM167 236h8v8h-8ZM191 236h8v8h-8ZM79 244h8v8h-8ZM167 244h8v8h-8ZM191 244h8v8h-8ZM167 252h8v8h-8ZM199 252h8v8h-8Z"/>
+<path fill="#344777" d="M151 84h8v8h-8ZM159 84h8v8h-8ZM167 84h8v8h-8ZM175 84h8v8h-8ZM183 84h8v8h-8ZM191 84h8v8h-8ZM143 92h8v8h-8ZM151 92h8v8h-8ZM159 92h8v8h-8ZM167 92h8v8h-8ZM175 92h8v8h-8ZM183 92h8v8h-8ZM191 92h8v8h-8ZM199 92h8v8h-8ZM207 92h8v8h-8ZM143 100h8v8h-8ZM151 100h8v8h-8ZM119 196h8v8h-8ZM127 196h8v8h-8ZM135 196h8v8h-8ZM143 196h8v8h-8ZM151 196h8v8h-8ZM159 196h8v8h-8ZM111 204h8v8h-8ZM119 204h8v8h-8ZM127 204h8v8h-8ZM135 204h8v8h-8ZM143 204h8v8h-8ZM167 204h8v8h-8ZM175 204h8v8h-8ZM183 204h8v8h-8ZM103 212h8v8h-8ZM111 212h8v8h-8ZM119 212h8v8h-8ZM127 212h8v8h-8ZM175 212h8v8h-8ZM183 212h8v8h-8ZM95 220h8v8h-8ZM103 220h8v8h-8ZM111 220h8v8h-8ZM175 220h8v8h-8ZM183 220h8v8h-8ZM79 228h8v8h-8ZM95 228h8v8h-8ZM175 228h8v8h-8ZM183 228h8v8h-8ZM175 236h8v8h-8ZM183 236h8v8h-8ZM175 244h8v8h-8ZM183 244h8v8h-8Z"/>
+<path fill="#ffa975" d="M159 108h8v8h-8ZM167 108h8v8h-8ZM183 108h8v8h-8ZM151 116h8v8h-8ZM167 116h8v8h-8ZM175 116h8v8h-8ZM183 116h8v8h-8ZM191 116h8v8h-8ZM199 116h8v8h-8ZM159 124h8v8h-8ZM167 124h8v8h-8ZM175 124h8v8h-8ZM183 124h8v8h-8ZM191 124h8v8h-8ZM175 132h8v8h-8ZM183 132h8v8h-8ZM207 148h8v8h-8ZM215 148h8v8h-8ZM199 156h8v8h-8ZM207 156h8v8h-8ZM215 156h8v8h-8ZM95 180h8v8h-8ZM103 180h8v8h-8ZM95 188h8v8h-8ZM103 188h8v8h-8Z"/>
+<path fill="#10968d" d="M135 148h8v8h-8ZM143 148h8v8h-8ZM151 148h8v8h-8ZM159 148h8v8h-8ZM167 148h8v8h-8ZM119 156h8v8h-8ZM135 156h8v8h-8ZM143 156h8v8h-8ZM151 156h8v8h-8ZM159 156h8v8h-8ZM167 156h8v8h-8ZM175 156h8v8h-8ZM111 164h8v8h-8ZM135 164h8v8h-8ZM143 164h8v8h-8ZM151 164h8v8h-8ZM159 164h8v8h-8ZM175 164h8v8h-8ZM199 164h8v8h-8ZM207 164h8v8h-8ZM103 172h8v8h-8ZM111 172h8v8h-8ZM127 172h8v8h-8ZM135 172h8v8h-8ZM143 172h8v8h-8ZM151 172h8v8h-8ZM159 172h8v8h-8ZM183 172h8v8h-8ZM191 172h8v8h-8ZM199 172h8v8h-8ZM119 180h8v8h-8ZM127 180h8v8h-8ZM135 180h8v8h-8ZM143 180h8v8h-8ZM151 180h8v8h-8Z"/>
+<path fill="#88ffbb" d="M79 132h8v8h-8ZM87 132h8v8h-8ZM95 132h8v8h-8ZM103 132h8v8h-8ZM135 132h8v8h-8ZM143 132h8v8h-8ZM151 132h8v8h-8ZM63 140h8v8h-8ZM71 140h8v8h-8ZM111 140h8v8h-8ZM119 140h8v8h-8ZM127 140h8v8h-8ZM135 140h8v8h-8ZM143 140h8v8h-8ZM151 140h8v8h-8ZM159 140h8v8h-8ZM167 140h8v8h-8ZM127 188h8v8h-8ZM135 188h8v8h-8ZM143 188h8v8h-8ZM151 188h8v8h-8ZM71 212h8v8h-8ZM79 212h8v8h-8ZM79 220h8v8h-8ZM71 244h8v8h-8ZM175 252h8v8h-8ZM183 252h8v8h-8ZM191 252h8v8h-8ZM167 260h8v8h-8ZM175 260h8v8h-8ZM183 260h8v8h-8ZM191 260h8v8h-8ZM199 260h8v8h-8ZM207 260h8v8h-8Z"/>
+<rect x="307" y="170" width="500" height="2" fill="#2a4556"/>
+</g>
+<text x="44" y="304" font-family="monospace" font-size="16" font-weight="700" fill="#76f7c4">21.1 KM  /  SEMARANG</text>
+<text x="308" y="53" font-family="monospace" font-size="16" font-weight="700" fill="#76f7c4">▶  PLAYER 01</text>
+<text x="652" y="53" font-family="monospace" font-size="16" font-weight="700" fill="#ffdc95">INDONESIA</text>
+<text x="306" y="102" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#f1f7ff">Muhammad Hadid Wiransetyo</text>
+<text x="308" y="142" font-family="monospace" font-size="25" font-weight="700" fill="#76f7c4">Frontend Engineer</text>
+<text x="308" y="205" font-family="monospace" font-size="16" font-weight="700" fill="#ffdc95">WORK</text>
+<text x="397" y="205" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#e3edf9">10 enterprise web applications</text>
+<text x="308" y="238" font-family="monospace" font-size="16" font-weight="700" fill="#ffdc95">STACK</text>
+<text x="397" y="238" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#e3edf9">React · Next.js · TypeScript</text>
+<text x="308" y="271" font-family="monospace" font-size="16" font-weight="700" fill="#ffdc95">UGM</text>
+<text x="397" y="271" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#e3edf9">Computer Science</text>
+<text x="308" y="304" font-family="monospace" font-size="16" font-weight="700" fill="#ffdc95">SPORT</text>
+<text x="397" y="304" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#e3edf9">Half marathoner</text></svg>

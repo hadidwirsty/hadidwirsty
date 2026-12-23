@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="48" viewBox="0 0 840 48" role="img" aria-label="Welcome, adventurer!">
+  <rect width="840" height="48" fill="#0b1727"/>
+  <text x="266" y="32" font-family="monospace" font-weight="bold" font-size="24" fill="#76f7c4">WELCOME, ADVENTURER!</text>
+  <rect x="580" y="8" width="320" height="32" fill="#0b1727">
+    <animate attributeName="x" dur="1.2s" calcMode="discrete" values="266;280;294;308;322;336;350;364;378;392;406;420;434;448;462;476;490;504;518;532;546;580" fill="freeze"/>
+  </rect>
+</svg>
