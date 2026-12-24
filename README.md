@@ -39,9 +39,9 @@
 <td width="50%" valign="top">
 <a href="https://koridor.vercel.app/"><img src="assets/koridor.jpg" alt="Koridor project preview"></a>
 <h3>04 · Koridor</h3>
-<p>Follow a simulated bus journey through GPS updates and station observations.</p>
-<p><strong>Next.js · TypeScript · Go</strong></p>
-<p><a href="https://koridor.vercel.app/">Explore simulation</a></p>
+<p>Filter a simulated bus route by time and see how late reports affect stop accessibility.</p>
+<p><strong>Next.js · TypeScript · Motion</strong></p>
+<p><a href="https://github.com/hadidwirsty/koridor-portal">Source &amp; tests</a> · <a href="https://koridor.vercel.app/#simulasi">Explore simulation</a></p>
 </td>
 </tr>
 </table>
