@@ -70,7 +70,7 @@
 <li><strong>MONARA 2.0</strong> — Service desk dashboards for tracking ticket status.</li>
 <li><strong>IS-WARE</strong> — Warehouse receipt issuance prototype covering five user roles.</li>
 <li><strong>CART</strong> — Security testing configuration in Nuxt 3.</li>
-<li><strong>PIS MARS</strong> — Shared Razor components for a Blazor Server portal.</li>
+<li><strong>PIS MARS</strong> — Standardized component and parameter contracts, handled null values in the CMS editor, and improved StickyMenu navigation in a Blazor Server (.NET 8) portal.</li>
 <li><strong>Enterprise portal maintenance</strong> — Reusable data sanitization for Vue, Nuxt 2, and Nuxt 3.</li>
 </ul>
 </details>
@@ -89,7 +89,7 @@
 <tr><td>State and data</td><td>TanStack Query, Zustand, Pinia, TanStack Table</td></tr>
 <tr><td>Forms</td><td>React Hook Form, Zod</td></tr>
 <tr><td>Backend</td><td>Node.js, Express.js, PostgreSQL, MongoDB, Drizzle ORM</td></tr>
-<tr><td>Testing</td><td>Vitest, React Testing Library</td></tr>
+<tr><td>Testing</td><td>Vitest, Node.js test runner</td></tr>
 <tr><td>Web security</td><td>XSS Hardening, DOM sanitization, CSP, file validation</td></tr>
 <tr><td>AI tooling</td><td>Model Context Protocol (MCP)</td></tr>
 </table>
@@ -111,7 +111,7 @@
 <ul>
 <li><strong>3rd Place, Data Analysis Category</strong> — DEXA-DIKE Innovation Award 2022 (DIKE Lab RPDL & Dexa Group)</li>
 <li><strong>Finalist</strong> — Hackathon HackGov UGM 2021</li>
-<li><strong>Head of Talent & Interest Division</strong> — HIMAKOM UGM (Feb 2022 – Feb 2023)</li>
+<li><strong>Head of Interests and Talents Division</strong> — HIMAKOM UGM (Feb 2022 – Feb 2023)</li>
 </ul>
 </details>
 
